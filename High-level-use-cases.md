@@ -1,4 +1,4 @@
-# Design strategy: High-level use cases
+High-level use cases
 
 Just high level
 
