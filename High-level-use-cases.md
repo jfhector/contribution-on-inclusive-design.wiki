@@ -15,7 +15,7 @@ Existing situations of struggle and desired outcomes that should inform how the 
 ## Table of content
 
 1. [Use cases of website developers](##-1.-Use-cases-of-website-developers)
-2. [Use cases of Assistive Technologies (AT) developers](##-2-Use-cases-of-Assistive-Technologies-(AT)-developers)
+2. [Use cases of Assistive Technologies (AT) developers](#-2-Use-cases-of-Assistive-Technologies-(AT)-developers)
 3. [Use cases of testing instructions contributors](##-3.-Use-cases-of-testing-instructions-contributors)
 4. [Use cases of testers](##-4.-Use-cases-of-testers)
 5. [Use cases of ARIA-AT project administrators](##-5.-Use-cases-of-ARIA-AT-project-administrators)
