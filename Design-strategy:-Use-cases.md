@@ -1,3 +1,3 @@
-# Design strategy – Use cases
+# Design strategy: Use cases
 
 Placeholder
